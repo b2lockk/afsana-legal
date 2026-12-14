@@ -1,2 +1,2 @@
 # afsana-legal
-Afsana privacy &amp; support pages
+Afşana gizlilik ve destek sayfaları (GitHub Pages).
